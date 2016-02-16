@@ -153,3 +153,5 @@ Cleanup our pins
 
     # cleanup
     GPIO.cleanup()
+
+The library (once complete) will make this a lot simpler as we'll just have to set the mode and the speed for the motor without messing with pins, etc.
